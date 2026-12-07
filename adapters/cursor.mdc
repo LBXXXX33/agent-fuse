@@ -1,0 +1,13 @@
+---
+description: Agent Fuse — 2-Strike Loop Fuse, Diff Budget, Verification Gate, and Memory Handoff
+globs:
+alwaysApply: true
+---
+
+# Agent Fuse Rules
+
+1. **2-Strike Loop Fuse**: If the same error signature fails twice after a fix attempt, STOP editing immediately. Log to `.agent-fuse/ledger.md` and present 2–3 options to the user.
+2. **Diff Budget**: Keep each fix within **3 files / 120 net lines**. Ask before exceeding.
+3. **Verification Proof**: Cite exact commands and observed exit codes/output run *after* the final edit. Never treat 0 results or skipped tests as a pass.
+4. **Danger Gate**: Confirm before `rm -rf`, database drops/resets, `git push --force`, or `git reset --hard`.
+5. **Memory Handoff**: If `HANDOFF-MEMORY.md` or `.agent-fuse/handoff.md` exists, read it first.

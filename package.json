@@ -1,0 +1,34 @@
+{
+  "name": "agent-fuse",
+  "version": "1.0.0",
+  "description": "2-Strike Loop Fuse, Diff Budget, Verification Gate, and Cross-Tool Memory Handoff for Coding Agents.",
+  "type": "module",
+  "bin": {
+    "agent-fuse": "./bin/agent-fuse.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "opencode",
+    "agent-skills",
+    "context-engineering",
+    "userscript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LBXXXX33/agent-fuse.git"
+  },
+  "homepage": "https://github.com/LBXXXX33/agent-fuse#readme",
+  "bugs": {
+    "url": "https://github.com/LBXXXX33/agent-fuse/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

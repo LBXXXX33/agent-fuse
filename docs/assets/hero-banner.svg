@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <rect width="1200" height="360" rx="16" fill="#0B1120"/>
+  <rect x="24" y="24" width="1152" height="312" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <text x="64" y="96" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">AGENT-FUSE // CIRCUIT BREAKER &amp; MEMORY HANDOFF</text>
+  <text x="64" y="152" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="44" font-weight="800">Stop Letting AI Loop for 8 Hours.</text>
+  <text x="64" y="196" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">2-Strike Loop Fuse · Diff Budget (3 files / 120 lines) · Verification Proof · Web-to-Agent Memory</text>
+
+  <rect x="64" y="236" width="290" height="64" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="86" y="264" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="14" font-weight="700">1. WEB CHAT EXPORTER</text>
+  <text x="86" y="286" fill="#E2E8F0" font-family="sans-serif" font-size="14">ChatGPT / Claude / DeepSeek → .md</text>
+
+  <text x="374" y="274" fill="#38BDF8" font-family="sans-serif" font-size="24" font-weight="700">→</text>
+
+  <rect x="412" y="236" width="320" height="64" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="434" y="264" fill="#34D399" font-family="ui-monospace, monospace" font-size="14" font-weight="700">2. HANDOFF-MEMORY.md</text>
+  <text x="434" y="286" fill="#E2E8F0" font-family="sans-serif" font-size="14">Goal + Files + Commands + Recent Turns</text>
+
+  <text x="752" y="274" fill="#38BDF8" font-family="sans-serif" font-size="24" font-weight="700">→</text>
+
+  <rect x="790" y="236" width="340" height="64" rx="10" fill="#1E293B" stroke="#EF4444"/>
+  <text x="812" y="264" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="14" font-weight="700">3. 2-STRIKE LOOP FUSE</text>
+  <text x="812" y="286" fill="#E2E8F0" font-family="sans-serif" font-size="14">Same error twice? Stop &amp; ask human.</text>
+</svg>
